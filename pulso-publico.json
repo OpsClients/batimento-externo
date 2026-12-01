@@ -1,9 +1,11 @@
 {
-  "gerado_em_utc": "2026-12-01T16:17:00.480Z",
+  "gerado_em_utc": "2026-12-01T17:02:04.647Z",
   "frota": {
     "parada": false,
     "motivos": []
   },
-  "observador_saudavel": true,
-  "problemas_do_observador": []
+  "observador_saudavel": false,
+  "problemas_do_observador": [
+    "1 problema(s) num vigia da maquina (detalhe no pulso privado)"
+  ]
 }
